@@ -714,8 +714,8 @@
                     </svg>
                 </span>
                 <span>
-                    <span class="brand-title">SPK AHP–TOPSIS</span>
-                    <span class="brand-sub">Sistem Pendukung Keputusan</span>
+                  <span class="brand-title">ELECTRA</span>
+                <span class="brand-sub">Sistem Pendukung Keputusan Mobil Listrik</span>
                 </span>
             </a>
 

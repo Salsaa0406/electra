@@ -753,7 +753,219 @@
             animation: none;
         }
     }
+
+/* =========================================================
+   OPTIMASI TAMPILAN HERO DI HP
+   ========================================================= */
+@media (max-width: 720px) {
+    .home-page {
+        padding: 10px;
+        border-radius: 16px;
+    }
+
+    .hero-card {
+        padding: 20px 17px;
+        gap: 12px;
+        border-radius: 18px;
+        margin-bottom: 16px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-eyebrow {
+        font-size: 10px;
+        padding: 6px 11px;
+        margin-bottom: 13px;
+        gap: 7px;
+    }
+
+    .hero-eyebrow .dot {
+        width: 6px;
+        height: 6px;
+    }
+
+    .hero-card h1 {
+        font-size: clamp(22px, 6vw, 27px);
+        line-height: 1.25;
+        letter-spacing: -0.5px;
+        margin-bottom: 12px;
+    }
+
+    .hero-desc {
+        font-size: 12.5px;
+        line-height: 1.65;
+        margin-bottom: 18px;
+    }
+
+    .hero-actions {
+        gap: 10px;
+    }
+
+    .hero-cta {
+        min-height: 44px;
+        padding: 11px 16px;
+        font-size: 13px;
+        border-radius: 11px;
+    }
+
+    .hero-note {
+        font-size: 11px;
+        justify-content: center;
+    }
+
+    .hero-stats {
+        margin-top: 19px;
+        padding-top: 15px;
+        gap: 7px;
+    }
+
+    .hero-stat {
+        padding: 9px 7px;
+        border-radius: 10px;
+    }
+
+    .hero-stat strong {
+        font-size: 14px;
+    }
+
+    .hero-stat span {
+        font-size: 10px;
+    }
+
+    .hero-visual {
+        order: -1;
+    }
+
+    .hero-visual svg {
+        max-width: 175px;
+    }
+}
+
+/* HP dengan layar kecil */
+@media (max-width: 380px) {
+    .hero-card {
+        padding: 17px 13px;
+    }
+
+    .hero-card h1 {
+        font-size: 22px;
+    }
+
+    .hero-desc {
+        font-size: 12px;
+    }
+
+    .hero-visual svg {
+        max-width: 145px;
+    }
+
+    .hero-stat strong {
+        font-size: 12px;
+    }
+
+    .hero-stat span {
+        font-size: 9px;
+    }
+}
+
+/* =========================================================
+   OPTIMASI BAGAN 5 TAHAPAN DI HP
+   ========================================================= */
+@media (max-width: 720px) {
+    .flow-card {
+        padding: 17px 14px;
+        border-radius: 17px;
+    }
+
+    .flow-card .block-head {
+        margin-bottom: 15px;
+    }
+
+    .flow-card .block-head h2 {
+        font-size: 17px;
+        line-height: 1.35;
+    }
+
+    .flow-card .block-head p {
+        font-size: 12px;
+        line-height: 1.5;
+        margin-top: 5px;
+    }
+
+    .flow-grid {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .flow-grid::before {
+        display: none;
+    }
+
+    .flow-step {
+        display: grid;
+        grid-template-columns: 30px minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        column-gap: 11px;
+        align-items: center;
+        text-align: left;
+        padding: 10px 12px;
+        border-radius: 11px;
+        min-height: 0;
+    }
+
+    .flow-num {
+        width: 27px;
+        height: 27px;
+        font-size: 11px;
+        grid-column: 1;
+        grid-row: 1 / 3;
+        margin: 0;
+        box-shadow: 0 0 0 3px #123a8f, 0 0 0 4px rgba(191, 219, 254, 0.7);
+    }
+
+    .flow-step.is-result .flow-num {
+        box-shadow: 0 0 0 3px #123a8f, 0 0 0 4px #86efac;
+    }
+
+    .flow-step h4 {
+        grid-column: 2;
+        grid-row: 1;
+        font-size: 12.5px;
+        line-height: 1.35;
+        margin: 0 0 2px;
+    }
+
+    .flow-step p {
+        grid-column: 2;
+        grid-row: 2;
+        font-size: 11px;
+        line-height: 1.4;
+    }
+}
+
+@media (max-width: 380px) {
+    .flow-card {
+        padding: 15px 11px;
+    }
+
+    .flow-step {
+        padding: 9px 10px;
+        column-gap: 10px;
+    }
+
+    .flow-step h4 {
+        font-size: 12px;
+    }
+
+    .flow-step p {
+        font-size: 10.5px;
+    }
+}
+
 </style>
+
 @endpush
 
 @section('content')
@@ -772,7 +984,7 @@
             </h1>
 
             <p class="hero-desc">
-                Aplikasi ini membantu Anda memilih mobil listrik secara objektif berdasarkan kriteria yang
+                ELECTRA (Electric Vehicle Ranking System) ini membantu Anda memilih mobil listrik secara objektif berdasarkan kriteria yang
                 Anda anggap penting. Bobot kriteria dihitung dengan metode <strong>AHP</strong>, lalu setiap
                 mobil diurutkan dengan metode <strong>TOPSIS</strong> sehingga Anda mendapatkan rekomendasi
                 yang jelas dan terukur.
@@ -995,7 +1207,7 @@
             </p>
             <div class="method-output">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
-                <span>Hasil: <strong>peringkat mobil listrik terbaik</strong></span>
+                <span>Hasil: <strong>Perangkingan Mobil Listrik</strong></span>
             </div>
         </div>
     </section>
